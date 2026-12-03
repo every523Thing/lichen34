@@ -1,7 +1,7 @@
 # Prompt image Three.js miner
 
-Drafts with distinct focuses are requested through the competition witness for each prompt image and rendered against
-it; leading drafts are rebuilt from an ordered list of parts round by round, and one module is returned within the limits.
+Drafts are requested through the competition witness for each prompt image and rendered against it; long thin objects
+keep the slant the photo shows, and rewrites follow an ordered part list and a photo-matching checklist.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
