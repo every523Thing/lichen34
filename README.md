@@ -1,6 +1,6 @@
 # Prompt image Three.js miner
 
-One draft per prompt image comes through the competition witness; seventeen rounds of gated rewrites and late detail
+One draft per prompt image comes through the competition witness; up to nineteen rounds of gated rewrites and late detail
 patches bring its renders closer to the image, and the final module stays inside the per-prompt limits.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
