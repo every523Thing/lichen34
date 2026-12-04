@@ -1,7 +1,7 @@
 # Prompt image Three.js miner
 
-Drafts are requested through the competition witness for each prompt image and rendered against it; long thin objects
-keep the slant the photo shows, and rewrites follow an ordered part list and a photo-matching checklist.
+One draft per prompt image comes through the competition witness; seventeen rounds of gated rewrites and late detail
+patches bring its renders closer to the image, and the final module stays inside the per-prompt limits.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
